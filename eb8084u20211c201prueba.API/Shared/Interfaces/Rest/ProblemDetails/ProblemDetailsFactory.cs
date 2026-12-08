@@ -7,7 +7,7 @@ using eb8084u20211c201prueba.API.Shared.Resources.Errors;
 namespace eb8084u20211c201prueba.API.Shared.Interfaces.Rest.ProblemDetails;
 
 /// <summary>Builds localized problem details responses from business errors.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class ProblemDetailsFactory(
     IStringLocalizer<CommonMessages> commonLocalizer,
     IStringLocalizer<ErrorMessages> errorLocalizer)

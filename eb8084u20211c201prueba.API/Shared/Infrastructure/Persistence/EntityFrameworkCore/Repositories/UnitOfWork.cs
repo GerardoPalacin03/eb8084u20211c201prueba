@@ -4,7 +4,7 @@ using eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFramewo
 namespace eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
 /// <summary>Entity Framework Core implementation of the unit of work.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class UnitOfWork(AppDbContext context) : IUnitOfWork
 {
     public async Task CompleteAsync(CancellationToken cancellationToken = default)

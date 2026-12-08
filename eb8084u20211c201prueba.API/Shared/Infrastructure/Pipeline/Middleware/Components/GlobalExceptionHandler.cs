@@ -7,7 +7,7 @@ using eb8084u20211c201prueba.API.Shared.Resources.Errors;
 namespace eb8084u20211c201prueba.API.Shared.Infrastructure.Pipeline.Middleware.Components;
 
 /// <summary>Turns unexpected exceptions into a localized problem details response.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class GlobalExceptionHandler(
     ILogger<GlobalExceptionHandler> logger,
     IProblemDetailsService problemDetailsService,

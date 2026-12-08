@@ -4,7 +4,7 @@ using eb8084u20211c201prueba.API.Shared.Infrastructure.Interfaces.AspNetCore.Con
 namespace eb8084u20211c201prueba.API.Shared.Infrastructure.Interfaces.AspNetCore.Configuration;
 
 /// <summary>Writes the controller names of the routes in kebab-case.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class KebabCaseRouteNamingConvention : IControllerModelConvention
 {
     public void Apply(ControllerModel controller)

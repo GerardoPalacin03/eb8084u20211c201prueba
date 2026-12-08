@@ -5,7 +5,7 @@ using eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFramewo
 namespace eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
 /// <summary>Entity Framework Core implementation of the common repository.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class BaseRepository<TEntity>(AppDbContext context) : IBaseRepository<TEntity> where TEntity : class
 {
     protected readonly AppDbContext Context = context;

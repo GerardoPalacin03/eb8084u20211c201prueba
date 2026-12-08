@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 namespace eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 
 /// <summary>Applies snake_case names and plural tables to the database objects.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public static class ModelBuilderExtensions
 {
     public static void UseSnakeCaseNamingConvention(this ModelBuilder builder)

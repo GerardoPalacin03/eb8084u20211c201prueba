@@ -3,7 +3,7 @@ using Humanizer;
 namespace eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 
 /// <summary>Text transformations for database names.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public static class StringExtensions
 {
     public static string ToSnakeCase(this string text)

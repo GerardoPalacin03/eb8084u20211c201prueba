@@ -1,7 +1,7 @@
 namespace eb8084u20211c201prueba.API.Shared.Domain.Model.Errors;
 
 /// <summary>Kind of error. It decides the HTTP status code of the response.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public enum EErrorType
 {
     Validation,
