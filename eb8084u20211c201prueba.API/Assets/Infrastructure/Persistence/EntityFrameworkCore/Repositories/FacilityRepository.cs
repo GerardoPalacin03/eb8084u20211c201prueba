@@ -8,7 +8,7 @@ using eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFramewo
 namespace eb8084u20211c201prueba.API.Assets.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
 /// <summary>Entity Framework Core repository of the facilities.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class FacilityRepository(AppDbContext context) : BaseRepository<Facility>(context), IFacilityRepository
 {
     public async Task<bool> ExistsByMedicalUnitCodeAsync(MedicalUnitCode medicalUnitCode,

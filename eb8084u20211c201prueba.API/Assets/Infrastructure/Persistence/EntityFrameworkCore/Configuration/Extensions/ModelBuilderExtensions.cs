@@ -6,7 +6,7 @@ using eb8084u20211c201prueba.API.Shared.Domain.Model.ValueObjects;
 namespace eb8084u20211c201prueba.API.Assets.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 
 /// <summary>Object-relational mapping of the assets context.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public static class ModelBuilderExtensions
 {
     public static void ApplyAssetsConfiguration(this ModelBuilder builder)
