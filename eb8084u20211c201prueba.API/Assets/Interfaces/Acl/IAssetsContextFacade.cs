@@ -1,7 +1,7 @@
 namespace eb8084u20211c201prueba.API.Assets.Interfaces.Acl;
 
 /// <summary>What the assets context offers to other bounded contexts.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public interface IAssetsContextFacade
 {
     /// <summary>Gets the capacity of a facility.</summary>
