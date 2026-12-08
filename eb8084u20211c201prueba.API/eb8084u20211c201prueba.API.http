@@ -1,0 +1,8 @@
+@host = http://localhost:5294
+
+### Create a facility (201)
+POST {{host}}/api/v1/facilities
+Content-Type: application/json
+
+{"medicalUnitCode": "MED-4321", "facilityType": "A", "careClinicId": 1, "capacity": 20}
+
