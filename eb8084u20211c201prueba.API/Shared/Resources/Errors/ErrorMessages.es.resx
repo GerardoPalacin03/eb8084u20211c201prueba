@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="GenericError" xml:space="preserve"><value>Ocurrió un error inesperado.</value></data>
+  <data name="Request.InvalidBody" xml:space="preserve"><value>El cuerpo de la solicitud es inválido o le faltan campos.</value></data>
+  <data name="Shared.InvalidCareClinicId" xml:space="preserve"><value>El id de la clínica debe ser 1, 2 o 3.</value></data>
+  <data name="Assets.InvalidMedicalUnitCode" xml:space="preserve"><value>El código de unidad médica debe tener el formato AAA-0000.</value></data>
+  <data name="Assets.InvalidFacilityType" xml:space="preserve"><value>El tipo de instalación debe ser A, B, C o D.</value></data>
+  <data name="Assets.InvalidCapacity" xml:space="preserve"><value>La capacidad debe estar entre 20 y 40.</value></data>
+  <data name="Assets.DuplicateMedicalUnitCode" xml:space="preserve"><value>Ya existe una instalación con el mismo código de unidad médica.</value></data>
+  <data name="Assets.FacilityNotFound" xml:space="preserve"><value>No se encontró la instalación.</value></data>
+  <data name="Operations.FacilityNotFound" xml:space="preserve"><value>No se encontró la instalación.</value></data>
+  <data name="Operations.PatientNotFound" xml:space="preserve"><value>No se encontró el paciente.</value></data>
+  <data name="Operations.PatientAlreadyHasAppointment" xml:space="preserve"><value>El paciente ya tiene una cita.</value></data>
+  <data name="Operations.InsurancePlanAssignedToAnotherFacility" xml:space="preserve"><value>Los pacientes de este plan de seguro están asignados a otra instalación.</value></data>
+  <data name="Operations.FacilityCapacityExceeded" xml:space="preserve"><value>La instalación alcanzó su capacidad.</value></data>
+</root>
