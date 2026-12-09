@@ -46,5 +46,11 @@
             <DependentUpon>ErrorMessages.cs</DependentUpon>
         </EmbeddedResource>
     </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Assets\" />
+      <Folder Include="Operations\" />
+      <Folder Include="Shared\" />
+    </ItemGroup>
     
 </Project>
