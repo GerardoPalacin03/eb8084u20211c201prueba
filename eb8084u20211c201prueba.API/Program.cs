@@ -14,6 +14,11 @@ using eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFramewo
 using eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 using eb8084u20211c201prueba.API.Shared.Infrastructure.Pipeline.Middleware.Components;
 using eb8084u20211c201prueba.API.Shared.Interfaces.Rest.ProblemDetails;
+using eb8084u20211c201prueba.API.Operations.Application.CommandServices;
+using eb8084u20211c201prueba.API.Operations.Application.Internal.CommandServices;
+using eb8084u20211c201prueba.API.Operations.Domain.Repositories;
+using eb8084u20211c201prueba.API.Operations.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -44,6 +49,11 @@ builder.Services.AddScoped<IFacilityRepository, FacilityRepository>();
 builder.Services.AddScoped<IFacilityCommandService, FacilityCommandService>();
 builder.Services.AddScoped<IFacilityQueryService, FacilityQueryService>();
 builder.Services.AddScoped<IAssetsContextFacade, AssetsContextFacade>();
+
+// Operations bounded context
+builder.Services.AddScoped<IPatientRepository, PatientRepository>();
+builder.Services.AddScoped<IAppointmentRepository, AppointmentRepository>();
+builder.Services.AddScoped<IAppointmentCommandService, AppointmentCommandService>();
 
 var app = builder.Build();
 
