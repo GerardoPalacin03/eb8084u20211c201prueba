@@ -3,7 +3,7 @@ using EntityFrameworkCore.CreatedUpdatedDate.Contracts;
 namespace eb8084u20211c201prueba.API.Operations.Domain.Model.Aggregates;
 
 /// <summary>Audit information of the Appointment aggregate.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public partial class Appointment : IEntityWithCreatedUpdatedDate
 {
     public DateTimeOffset? CreatedAt { get; private set; }

@@ -4,7 +4,7 @@ using eb8084u20211c201prueba.API.Operations.Domain.Model.Entities;
 namespace eb8084u20211c201prueba.API.Operations.Infrastructure.Persistence.EntityFrameworkCore.Seeding;
 
 /// <summary>Registers the predefined patients that are missing.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public static class PatientSeeder
 {
     private static Patient[] PredefinedPatients() =>

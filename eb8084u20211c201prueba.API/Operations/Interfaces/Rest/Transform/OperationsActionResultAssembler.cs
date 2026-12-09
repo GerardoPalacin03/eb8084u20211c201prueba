@@ -6,7 +6,7 @@ using eb8084u20211c201prueba.API.Shared.Interfaces.Rest.ProblemDetails;
 namespace eb8084u20211c201prueba.API.Operations.Interfaces.Rest.Transform;
 
 /// <summary>Converts the outcomes of the operations context into HTTP responses.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public static class OperationsActionResultAssembler
 {
     public static IActionResult ToActionResultFromCreateAppointmentResult(

@@ -10,7 +10,7 @@ using eb8084u20211c201prueba.API.Shared.Domain.Repositories;
 namespace eb8084u20211c201prueba.API.Operations.Application.Internal.CommandServices;
 
 /// <summary>Command service of the appointments.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class AppointmentCommandService(
     IAppointmentRepository appointmentRepository,
     IPatientRepository patientRepository,

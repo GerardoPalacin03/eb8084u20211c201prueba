@@ -6,5 +6,5 @@ using eb8084u20211c201prueba.API.Shared.Infrastructure.Persistence.EntityFramewo
 namespace eb8084u20211c201prueba.API.Operations.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
 /// <summary>Entity Framework Core repository of the patients.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class PatientRepository(AppDbContext context) : BaseRepository<Patient>(context), IPatientRepository;

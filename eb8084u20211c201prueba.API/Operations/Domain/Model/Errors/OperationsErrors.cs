@@ -3,7 +3,7 @@ using eb8084u20211c201prueba.API.Shared.Domain.Model.Errors;
 namespace eb8084u20211c201prueba.API.Operations.Domain.Model.Errors;
 
 /// <summary>Business errors of the operations context.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public static class OperationsErrors
 {
     public static readonly Error FacilityNotFound =

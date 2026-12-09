@@ -8,7 +8,7 @@ using ProblemDetailsFactory = eb8084u20211c201prueba.API.Shared.Interfaces.Rest.
 namespace eb8084u20211c201prueba.API.Operations.Interfaces.Rest;
 
 /// <summary>REST endpoint of the appointments of a facility.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 [ApiController]
 [Route("api/v1/facilities/{facilityId:int}/appointments")]
 [Produces(MediaTypeNames.Application.Json)]

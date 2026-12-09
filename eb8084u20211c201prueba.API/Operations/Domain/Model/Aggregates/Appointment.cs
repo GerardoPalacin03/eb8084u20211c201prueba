@@ -3,7 +3,7 @@ using eb8084u20211c201prueba.API.Operations.Domain.Model.Commands;
 namespace eb8084u20211c201prueba.API.Operations.Domain.Model.Aggregates;
 
 /// <summary>Medical appointment aggregate root.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public partial class Appointment
 {
     // Required by Entity Framework Core

@@ -3,7 +3,7 @@ using eb8084u20211c201prueba.API.Shared.Domain.Model.ValueObjects;
 namespace eb8084u20211c201prueba.API.Operations.Domain.Model.Entities;
 
 /// <summary>Patient entity. Its data is predefined and registered by seeding.</summary>
-/// <remarks>APELLIDOS_NOMBRES</remarks>
+/// <remarks>Gerardo Palacin</remarks>
 public class Patient
 {
     // Required by Entity Framework Core
